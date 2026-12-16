@@ -15,7 +15,7 @@ $("#themeSwitch").addEventListener("click",()=>{theme=theme==="dark"?"light":"da
 $("#year").textContent=new Date().getFullYear();
 
 // Keep portfolio cards presentable when a video has not been added or cannot load.
-$(".portfolio-video").forEach(video=>{
+$$(".portfolio-video").forEach(video=>{
   const media=video.closest(".portfolio-media");
   const placeholder=$(".portfolio-empty",media);
   const showPlaceholder=()=>{video.dataset.ready="false";placeholder.hidden=false};
