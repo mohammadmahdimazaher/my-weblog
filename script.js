@@ -14,6 +14,17 @@ $("#languageSwitch").addEventListener("click",()=>{language=language==="fa"?"en"
 $("#themeSwitch").addEventListener("click",()=>{theme=theme==="dark"?"light":"dark";applyTheme()});
 $("#year").textContent=new Date().getFullYear();
 
+// Keep portfolio cards presentable when a video has not been added or cannot load.
+$(".portfolio-video").forEach(video=>{
+  const media=video.closest(".portfolio-media");
+  const placeholder=$(".portfolio-empty",media);
+  const showPlaceholder=()=>{video.dataset.ready="false";placeholder.hidden=false};
+  const showVideo=()=>{video.dataset.ready="true";placeholder.hidden=true};
+  video.addEventListener("loadeddata",showVideo);
+  video.addEventListener("error",showPlaceholder);
+  if(video.readyState>=2)showVideo();
+});
+
 
 const intro=$("#intro");
 const introSeen=sessionStorage.getItem("mmd-intro-seen");
