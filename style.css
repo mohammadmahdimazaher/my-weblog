@@ -55,3 +55,11 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
 .about-copy .about-portrait-photo{grid-column:1;grid-row:1 / span 3;width:100%;height:280px;max-width:100%;object-fit:cover;object-position:center 28%;margin:0;border-radius:22px;display:block}
 .about-copy p,.about-copy .about-signature{grid-column:2;min-width:0}
 @media(max-width:680px){.about-copy{grid-template-columns:minmax(0,1fr);row-gap:0}.about-copy .about-portrait-photo{grid-column:1;grid-row:auto;width:min(100%,210px);height:235px;margin:0 auto 22px}.about-copy p,.about-copy .about-signature{grid-column:1}}
+
+
+/* About section: move the portrait into the featured statement panel */
+.about-photo-panel{height:350px;min-height:0;padding:14px;display:grid;place-items:center;background:radial-gradient(ellipse at center,rgba(139,92,246,.16),rgba(34,211,238,.04) 58%,var(--surface) 100%);}
+.about-photo-panel:after{display:none}
+.about-feature-photo{display:block;width:100%;height:100%;object-fit:contain;object-position:center;border-radius:14px;}
+.about-copy{display:block;min-width:0}
+@media(max-width:680px){.about-photo-panel{height:320px;padding:10px}.about-feature-photo{border-radius:12px}}
