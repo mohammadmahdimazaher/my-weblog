@@ -67,3 +67,7 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
 /* Videos are loaded directly from the project assets folder */
 .portfolio-video{display:block;}
 .portfolio-upload{display:none!important}
+
+/* Hide the old empty placeholder so it cannot cover local video files */
+.portfolio-media .portfolio-empty{display:none!important}
+.portfolio-media .portfolio-video{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain;background:#050914}
