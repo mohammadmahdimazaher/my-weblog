@@ -60,16 +60,22 @@ $("#contactForm").addEventListener("submit",async e=>{
  const form=e.currentTarget,button=form.querySelector('button[type="submit"]'),feedback=$("#contactFeedback");
  const data=new FormData(form),name=String(data.get("name")||"").trim(),email=String(data.get("email")||"").trim(),message=String(data.get("message")||"").trim();
  const setFeedback=(msg,error=false)=>{feedback.textContent=msg;feedback.dataset.state=error?"error":"success"};
- if(!window.MMD_SUPABASE?.url||!window.MMD_SUPABASE?.anonKey){setFeedback(language==="fa"?"سرویس پیام هنوز پیکربندی نشده است.":"The message service is not configured yet.",true);return}
  button.disabled=true;button.dataset.originalText=button.textContent;button.textContent=language==="fa"?"در حال ارسال...":"Sending...";
  try{
-  const client=window.supabase.createClient(window.MMD_SUPABASE.url,window.MMD_SUPABASE.anonKey);
-  const {error}=await client.functions.invoke("send-contact",{body:{name,email,message,language}});
-  if(error)throw error;
+  const response=await fetch("http://127.0.0.1:8000/api/messages/",{
+   method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({name,email,message,language})
+  });
+  const result=await response.json();
+  if(!response.ok||!result.ok)throw new Error(result.error||"Request failed");
   form.reset();
-  setFeedback(language==="fa"?"پیام شما با موفقیت ثبت شد. نتیجه بررسی از طریق ایمیل به شما اطلاع داده خواهد شد.":"Your message has been received. We will email you after reviewing it.");
- }catch(err){console.error("Contact submission failed:",err);setFeedback(language==="fa"?"ارسال پیام انجام نشد. لطفاً کمی بعد دوباره تلاش کنید.":"Message could not be sent. Please try again later.",true)}
- finally{button.disabled=false;button.textContent=button.dataset.originalText|| (language==="fa"?"ارسال پیام":"Send message")}
+  setFeedback(language==="fa"?"پیام شما با موفقیت ثبت شد. ممنون از اینکه پیام دادی!":"Your message has been received. Thank you!");
+ }catch(err){
+  console.error("Contact submission failed:",err);
+  setFeedback(language==="fa"?"ثبت پیام انجام نشد. مطمئن شو سرور Django در حال اجراست و دوباره تلاش کن.":"Message could not be sent. Make sure the Django server is running and try again.",true);
+ }finally{
+  button.disabled=false;button.textContent=button.dataset.originalText||(language==="fa"?"ارسال پیام":"Send message");
+ }
 });
 
 const tilt=$("#portraitTilt"),finePointer=matchMedia("(hover:hover) and (pointer:fine)").matches;
