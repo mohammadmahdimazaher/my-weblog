@@ -263,3 +263,55 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+
+/* Mobile viewport correction: prevent the document from leaving a blank side gutter */
+@media (max-width: 760px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  body { position: relative; }
+  main, header, footer, section, .section-shell, .hero, .intro-strip,
+  .content-section, .contact-section, .contact-panel {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .section-shell, .hero, .intro-strip {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  img, video, iframe, svg, canvas {
+    max-width: 100%;
+  }
+  .hero > *, .about-layout > *, .posts-grid > *,
+  .portfolio-grid > *, .toolkit-grid > *, .contact-form > *,
+  .site-footer > * {
+    min-width: 0;
+  }
+  .hero-visual, .about-photo-panel, .portfolio-media,
+  .contact-panel, .article-sheet {
+    overflow: clip;
+  }
+  .ambient-one, .ambient-two {
+    max-width: 100vw;
+    pointer-events: none;
+  }
+  .intro-strip p, .section-heading > p, .about-copy,
+  .post-card, .portfolio-info, .timeline-detail,
+  .contact-panel > p, .contact-links a, .site-footer p {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 420px) {
+  .section-shell, .hero, .intro-strip {
+    width: calc(100% - 28px);
+  }
+  .contact-panel { width: 100%; }
+  .section-heading h2, .contact-panel h2 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
