@@ -315,3 +315,35 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Mobile: never leave reveal elements invisible when the observer misses the first viewport */
+@media (max-width: 760px) {
+  .reveal,
+  .reveal.visible {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+  }
+  .hero {
+    min-height: 0 !important;
+    height: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+  }
+  .hero-copy {
+    display: block !important;
+    position: relative;
+    width: 100%;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .hero-visual {
+    display: grid !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
