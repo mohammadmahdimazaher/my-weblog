@@ -347,3 +347,38 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
     visibility: visible !important;
   }
 }
+
+
+/* RTL mobile alignment: use the physical right side of the phone, not left */
+@media (max-width: 760px) {
+  html[dir="rtl"] main {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+  html[dir="rtl"] .section-shell,
+  html[dir="rtl"] .hero,
+  html[dir="rtl"] .intro-strip {
+    width: calc(100% - 28px);
+    margin-right: auto;
+    margin-left: auto;
+  }
+  html[dir="rtl"] .hero-copy,
+  html[dir="rtl"] .section-heading,
+  html[dir="rtl"] .section-heading > div,
+  html[dir="rtl"] .section-heading h2,
+  html[dir="rtl"] .section-heading > p,
+  html[dir="rtl"] .about-copy,
+  html[dir="rtl"] .contact-panel {
+    text-align: right !important;
+  }
+  html[dir="rtl"] .section-heading {
+    align-items: flex-end !important;
+    width: 100%;
+  }
+  html[dir="rtl"] .hero-tags,
+  html[dir="rtl"] .hero-footnote,
+  html[dir="rtl"] .hero-actions {
+    justify-content: flex-start;
+  }
+}
