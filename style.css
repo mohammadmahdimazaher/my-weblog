@@ -414,3 +414,51 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
     margin-left: 0 !important;
   }
 }
+
+
+/* Definitive RTL mobile text alignment and width reset */
+@media screen and (max-width: 760px) {
+  html[dir="rtl"] body main {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  html[dir="rtl"] body main .section-shell,
+  html[dir="rtl"] body main .hero,
+  html[dir="rtl"] body main .intro-strip {
+    width: calc(100% - 28px) !important;
+    max-width: none !important;
+    margin-right: auto !important;
+    margin-left: auto !important;
+  }
+  html[dir="rtl"] body main .hero-copy,
+  html[dir="rtl"] body main .hero-copy > *,
+  html[dir="rtl"] body main .section-heading,
+  html[dir="rtl"] body main .section-heading > *,
+  html[dir="rtl"] body main .about-copy,
+  html[dir="rtl"] body main .about-copy > *,
+  html[dir="rtl"] body main .contact-panel,
+  html[dir="rtl"] body main .contact-panel > *,
+  html[dir="rtl"] body main .post-card,
+  html[dir="rtl"] body main .portfolio-info {
+    box-sizing: border-box !important;
+    max-width: 100% !important;
+    text-align: right !important;
+  }
+  html[dir="rtl"] body main .hero-copy,
+  html[dir="rtl"] body main .section-heading,
+  html[dir="rtl"] body main .about-copy,
+  html[dir="rtl"] body main .contact-panel {
+    width: 100% !important;
+    align-self: stretch !important;
+  }
+  html[dir="rtl"] body main .hero-description,
+  html[dir="rtl"] body main .section-heading > p,
+  html[dir="rtl"] body main .about-copy p,
+  html[dir="rtl"] body main .contact-panel > p,
+  html[dir="rtl"] body main .post-summary {
+    width: 100% !important;
+    max-width: none !important;
+    margin-inline: 0 !important;
+    text-align: right !important;
+  }
+}
