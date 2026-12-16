@@ -12,7 +12,7 @@ function applyTheme(){root.dataset.theme=theme;$("#themeSwitch .theme-icon").tex
 applyLanguage();applyTheme();
 $("#languageSwitch").addEventListener("click",()=>{language=language==="fa"?"en":"fa";applyLanguage()});
 $("#themeSwitch").addEventListener("click",()=>{theme=theme==="dark"?"light":"dark";applyTheme()});
-$("#year").textContent=new Date().getFullYear();let currentUrl="";picker.addEventListener("change",()=>{const file=picker.files&&picker.files[0];if(!file)return;if(!file.type.startsWith("video/")){picker.value="";return}if(currentUrl)URL.revokeObjectURL(currentUrl);currentUrl=URL.createObjectURL(file);video.src=currentUrl;video.hidden=false;empty.hidden=true;video.load()})});
+$("#year").textContent=new Date().getFullYear();
 
 
 const intro=$("#intro");
