@@ -75,7 +75,7 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
 
 /* Release fallback: keep a clear portfolio state when a video file is missing */
 .portfolio-media{position:relative}
-.portfolio-media .portfolio-empty{position:absolute;inset:0;z-index:3;display:flex;min-height:100%;background:linear-gradient(135deg,rgba(11,16,32,.92),rgba(23,31,56,.9))}
+.portfolio-media .portfolio-empty{position:absolute;inset:0;z-index:3;display:flex!important;min-height:100%;background:linear-gradient(135deg,rgba(11,16,32,.92),rgba(23,31,56,.9))}
 .portfolio-media .portfolio-empty[hidden]{display:none!important}
 .portfolio-media .portfolio-video{opacity:0;transition:opacity .25s ease}
 .portfolio-media .portfolio-video[data-ready="true"]{opacity:1}
