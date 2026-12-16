@@ -42,3 +42,4 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
 .portfolio-upload input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.portfolio-upload b{font-size:1.1rem;color:var(--cyan)}
 @media(max-width:850px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.portfolio-grid{grid-template-columns:1fr}.portfolio-info{padding:16px}}
+\n/* About profile portrait */\n.about-portrait-photo{display:block;width:min(100%,260px);height:290px;object-fit:cover;object-position:center 30%;border-radius:24px;border:1px solid rgba(139,92,246,.45);box-shadow:0 12px 45px rgba(139,92,246,.18);margin-bottom:24px}\n
