@@ -80,3 +80,85 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
 .portfolio-media .portfolio-video{opacity:0;transition:opacity .25s ease}
 .portfolio-media .portfolio-video[data-ready="true"]{opacity:1}
 @media(prefers-reduced-motion:reduce){.portfolio-media .portfolio-video{transition:none}}
+
+
+/* Final responsive polish: tablets and small phones */
+@media(max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:8px;min-height:auto;padding-top:125px}
+  .hero-visual{min-height:390px}
+  .hero-copy{max-width:680px;width:100%;margin-inline:auto}
+  .about-layout{grid-template-columns:minmax(0,1fr);gap:28px}
+  .posts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .post-featured{transform:none}
+  .post-featured:hover{transform:translateY(-5px)}
+}
+@media(max-width:680px){
+  html{scroll-padding-top:82px}
+  .section-shell{width:calc(100% - 32px)}
+  .site-header{width:calc(100% - 20px);padding-inline:12px}
+  .header-actions{gap:6px;margin-inline:8px}
+  .language-switch,.theme-switch,.menu-toggle{min-width:40px;min-height:40px}
+  .main-nav{grid-template-columns:repeat(2,minmax(0,1fr));max-height:calc(100svh - 100px);overflow-y:auto}
+  .hero{padding-top:112px}
+  .hero-visual{min-height:360px}
+  .hero-copy{min-width:0}
+  .hero h1{font-size:clamp(2.2rem,10vw,3.35rem);line-height:1.35;overflow-wrap:break-word}
+  .hero-description,.section-heading>p,.about-copy p,.contact-panel>p{overflow-wrap:anywhere}
+  .hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .hero-actions .button{min-width:0;padding-inline:10px;font-size:11px}
+  .hero-footnote{margin-top:25px}
+  .intro-strip{align-items:flex-start}
+  .intro-strip p{min-width:0}
+  .section-heading h2{font-size:clamp(1.9rem,8vw,2.4rem);overflow-wrap:anywhere}
+  .about-photo-panel{width:100%;max-width:100%;height:clamp(240px,72vw,320px)}
+  .posts-grid{grid-template-columns:minmax(0,1fr)}
+  .post-card{min-width:0}
+  .portfolio-grid{grid-template-columns:minmax(0,1fr);gap:15px}
+  .portfolio-card{min-width:0}
+  .portfolio-media{aspect-ratio:16/10}
+  .portfolio-video{touch-action:pan-y}
+  .timeline-trigger{grid-template-columns:minmax(0,1fr) 24px}
+  .timeline-trigger strong{min-width:0;overflow-wrap:anywhere}
+  .toolkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .toolkit-card{min-width:0}
+  .toolkit-card>div{min-width:0}
+  .toolkit-card strong{overflow-wrap:anywhere}
+  .contact-panel{min-width:0}
+  .contact-form{width:100%;min-width:0}
+  .contact-form input,.contact-form textarea{min-width:0;font-size:16px}
+  .contact-links{flex-wrap:wrap}
+  .contact-links a{min-width:0}
+  .site-footer{padding-inline:8px}
+  .article-sheet{width:100%;min-width:0}
+}
+@media(max-width:390px){
+  .section-shell{width:calc(100% - 26px)}
+  .brand{font-size:21px}
+  .site-header{padding-inline:9px}
+  .header-actions{margin-inline:5px}
+  .language-switch,.theme-switch,.menu-toggle{min-width:36px;width:36px;height:38px}
+  .hero-visual{min-height:330px}
+  .portrait-frame{width:min(245px,72vw);height:310px}
+  .orbit-a{width:290px;height:205px}
+  .orbit-b{width:275px;height:235px}
+  .status-card{right:-5px;max-width:calc(100% - 12px);gap:7px}
+  .hero h1{font-size:clamp(2rem,9.5vw,2.55rem)}
+  .hero-actions{grid-template-columns:1fr}
+  .intro-strip{gap:9px}
+  .strip-label{white-space:normal;max-width:85px}
+  .toolkit-grid{grid-template-columns:minmax(0,1fr)}
+  .toolkit-card{min-height:76px}
+  .contact-panel{padding:23px 15px}
+  .contact-panel h2{font-size:clamp(2rem,10vw,2.5rem)}
+  .contact-links{display:grid;grid-template-columns:1fr}
+}
+@media(hover:none){
+  .portfolio-card:hover,.toolkit-card:hover,.post-card:hover,.button:hover{transform:none}
+  .main-nav a,.portfolio-upload,.contact-links a{min-height:42px}
+}
+@media(orientation:landscape) and (max-height:520px) and (max-width:900px){
+  .hero{padding-top:100px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+  .hero-visual{min-height:290px;order:0}
+  .portrait-frame{height:260px;width:210px}
+  .orbit-a,.orbit-b{width:260px;height:210px}
+}
