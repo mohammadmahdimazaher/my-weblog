@@ -81,7 +81,7 @@ const posts=[
 const overlay=$("#articleOverlay"),articleBody=$("#articleBody");
 function openPost(index){const post=posts[index];$("#articleCategory").textContent=post.category;$("#articleReadTime").textContent=post.time;$("#articleTitle").textContent=post.title[language];$("#articleIntro").textContent=post.intro[language];articleBody.replaceChildren();post.body[language].forEach(([heading,paragraph])=>{const h=document.createElement("h3");h.textContent=heading;const p=document.createElement("p");p.textContent=paragraph;articleBody.append(h,p)});overlay.classList.add("open");overlay.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";$("#articleSheet").scrollTop=0}
 function closePost(){overlay.classList.remove("open");overlay.setAttribute("aria-hidden","true");document.body.style.overflow=""}
-$$(".post-card").forEach(card=>card.addEventListener("click",()=>openPost(Number(card.dataset.post))));
+
 $("#articleClose").addEventListener("click",closePost);$("#articleBack").addEventListener("click",closePost);overlay.addEventListener("click",e=>{if(e.target===overlay)closePost()});addEventListener("keydown",e=>{if(e.key==="Escape"){closePost();closeIntro()}});
 $("#contactForm").addEventListener("submit",async e=>{
  e.preventDefault();
