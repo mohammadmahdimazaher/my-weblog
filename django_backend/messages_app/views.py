@@ -31,6 +31,8 @@ def create_contact_message(request):
             {"ok": False, "error": "تعداد درخواست‌ها زیاد است. کمی بعد دوباره تلاش کنید."},
             status=429,
         )
+    # Count every attempt, including malformed submissions, to prevent easy bypass.
+    cache.set(throttle_key, attempts + 1, timeout=600)
 
     try:
         data = json.loads(request.body.decode("utf-8"))
@@ -55,5 +57,4 @@ def create_contact_message(request):
         return JsonResponse({"ok": False, "error": "ایمیل معتبر وارد کنید."}, status=400)
 
     ContactMessage.objects.create(name=name, email=email, message=message, language=language)
-    cache.set(throttle_key, attempts + 1, timeout=600)
     return JsonResponse({"ok": True, "message": "پیام شما با موفقیت ثبت شد."}, status=201)
