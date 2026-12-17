@@ -34,7 +34,7 @@ function updateSeoMetadata(){
  const twitterDescription=document.querySelector('meta[name="twitter:description"]');
  if(twitterDescription)twitterDescription.content=copy.description;
 }
-function applyLanguage(){const t=translations[language];root.lang=language;root.dir=language==="fa"?"rtl":"ltr";document.body.lang=language;updateSeoMetadata();$("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(t[key])el.textContent=t[key]});$$("[data-placeholder-fa]").forEach(el=>el.placeholder=el.dataset["placeholder"+(language==="fa"?"Fa":"En")]);$("#languageSwitch").textContent=language==="fa"?"EN":"FA";document.title=language==="fa"?"MMD. — فضای دیجیتال شخصی":"MMD. — Personal Digital Space";localStorage.setItem("mmd-language",language)}
+function applyLanguage(){const t=translations[language];root.lang=language;root.dir=language==="fa"?"rtl":"ltr";document.body.lang=language;updateSeoMetadata();$("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(t[key])el.textContent=t[key]});$$("[data-placeholder-fa]").forEach(el=>el.placeholder=el.dataset["placeholder"+(language==="fa"?"Fa":"En")]);$("#languageSwitch").textContent=language==="fa"?"EN":"FA";localStorage.setItem("mmd-language",language)}
 function applyTheme(){root.dataset.theme=theme;$("#themeSwitch .theme-icon").textContent=theme==="dark"?"☼":"☾";document.querySelector('meta[name="theme-color"]').content=theme==="dark"?"#0b1020":"#f4f5fb";localStorage.setItem("mmd-theme",theme)}
 applyLanguage();applyTheme();
 $("#languageSwitch").addEventListener("click",()=>{const next=language==="fa"?"en":"fa";window.location.href=next==="en"?"en/":"../"});
