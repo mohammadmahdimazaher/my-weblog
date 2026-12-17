@@ -7,7 +7,34 @@ en:{skip:"Skip intro",navAbout:"About",navWriting:"Writing",navPortfolio:"Portfo
 };
 let language=localStorage.getItem("mmd-language")||"fa";
 let theme=localStorage.getItem("mmd-theme")||"dark";
-function applyLanguage(){const t=translations[language];root.lang=language;root.dir=language==="fa"?"rtl":"ltr";document.body.lang=language;$$("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(t[key])el.textContent=t[key]});$$("[data-placeholder-fa]").forEach(el=>el.placeholder=el.dataset["placeholder"+(language==="fa"?"Fa":"En")]);$("#languageSwitch").textContent=language==="fa"?"EN":"FA";document.title=language==="fa"?"MMD. — فضای دیجیتال شخصی":"MMD. — Personal Digital Space";localStorage.setItem("mmd-language",language)}
+
+const seoCopy={
+ fa:{
+  title:"MMD. — فضای دیجیتال شخصی محمدمهدی",
+  description:"وب‌سایت شخصی محمدمهدی؛ نوشته‌هایی درباره توسعه وب، تکنولوژی، تجربه‌های یادگیری و ایده‌های خلاقانه."
+ },
+ en:{
+  title:"MMD. — Mohammad Mahdi's Personal Website",
+  description:"Mohammad Mahdi's personal website: writing about web development, technology, learning experiences, and creative ideas."
+ }
+};
+function updateSeoMetadata(){
+ const copy=seoCopy[language];
+ document.title=copy.title;
+ const description=document.querySelector('meta[name="description"]');
+ if(description)description.content=copy.description;
+ const ogTitle=document.querySelector('meta[property="og:title"]');
+ if(ogTitle)ogTitle.content=copy.title;
+ const ogDescription=document.querySelector('meta[property="og:description"]');
+ if(ogDescription)ogDescription.content=copy.description;
+ const ogLocale=document.querySelector('meta[property="og:locale"]');
+ if(ogLocale)ogLocale.content=language==="fa"?"fa_IR":"en_US";
+ const twitterTitle=document.querySelector('meta[name="twitter:title"]');
+ if(twitterTitle)twitterTitle.content=copy.title;
+ const twitterDescription=document.querySelector('meta[name="twitter:description"]');
+ if(twitterDescription)twitterDescription.content=copy.description;
+}
+function applyLanguage(){const t=translations[language];root.lang=language;root.dir=language==="fa"?"rtl":"ltr";document.body.lang=language;updateSeoMetadata();$("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(t[key])el.textContent=t[key]});$$("[data-placeholder-fa]").forEach(el=>el.placeholder=el.dataset["placeholder"+(language==="fa"?"Fa":"En")]);$("#languageSwitch").textContent=language==="fa"?"EN":"FA";document.title=language==="fa"?"MMD. — فضای دیجیتال شخصی":"MMD. — Personal Digital Space";localStorage.setItem("mmd-language",language)}
 function applyTheme(){root.dataset.theme=theme;$("#themeSwitch .theme-icon").textContent=theme==="dark"?"☼":"☾";document.querySelector('meta[name="theme-color"]').content=theme==="dark"?"#0b1020":"#f4f5fb";localStorage.setItem("mmd-theme",theme)}
 applyLanguage();applyTheme();
 $("#languageSwitch").addEventListener("click",()=>{language=language==="fa"?"en":"fa";applyLanguage()});
