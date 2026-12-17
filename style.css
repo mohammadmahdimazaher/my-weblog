@@ -462,3 +462,17 @@ html[dir=ltr] body{font-family:Inter,sans-serif}html[dir=ltr] .hero h1,html[dir=
     text-align: right !important;
   }
 }
+
+
+/* SEO article pages */
+.post-card{text-decoration:none;}
+.article-page-shell{width:min(900px,calc(100% - 40px));margin:150px auto 80px;}
+.article-page-card{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,6vw,68px);box-shadow:var(--shadow);}
+.article-page-card .article-page-back{display:inline-flex;margin-bottom:34px;color:var(--cyan);font-size:13px;text-decoration:none;}
+.article-page-card h1{font:700 clamp(2rem,5vw,3.4rem)/1.45 "Dana","Vazirmatn",sans-serif;margin:26px 0 16px;color:var(--text);}
+.article-page-card .article-page-intro{font-size:16px;line-height:2.1;color:var(--muted);padding-bottom:26px;border-bottom:1px solid var(--line);}
+.article-page-card .article-page-body{font-size:15px;line-height:2.35;color:var(--muted);}
+.article-page-card .article-page-body h2{font:700 22px/1.7 "Dana","Vazirmatn",sans-serif;color:var(--text);margin:34px 0 10px;}
+.article-page-card .article-page-meta{display:flex;gap:18px;color:var(--cyan);font:11px "Space Grotesk",sans-serif;letter-spacing:.08em;}
+html[dir=ltr] .article-page-card h1,html[dir=ltr] .article-page-card .article-page-body h2{font-family:"Space Grotesk",sans-serif;}
+@media(max-width:600px){.article-page-shell{width:calc(100% - 24px);margin:112px auto 45px}.article-page-card{padding:24px 18px;border-radius:18px}.article-page-card .article-page-body{font-size:13px}}
