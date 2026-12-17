@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+  <meta name="description" content="Mohammad Mahdi’s personal website: writing about web development, technology, learning experiences, and creative ideas.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MMD.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="MMD. — Mohammad Mahdi’s Personal Website">
+  <meta property="og:description" content="Mohammad Mahdi’s personal website: writing about web development, technology, learning experiences, and creative ideas.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MMD. — Mohammad Mahdi’s Personal Website">
+  <meta name="twitter:description" content="Mohammad Mahdi’s personal website: writing about web development, technology, learning experiences, and creative ideas.">
+  <title>MMD. — Mohammad Mahdi’s Personal Website</title>
+  <script type="application/ld+json" id="structuredData">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#person",
+        "name": "محمدمهدی",
+        "alternateName": "Mohammad Mahdi",
+        "description": "Web developer interested in technology, digital experiences, and continuous learning.",
+        "knowsAbout": ["Web development", "HTML", "CSS", "JavaScript", "Python", "Django", "UI/UX"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "#website",
+        "name": "MMD. — Personal Digital Space",
+        "description": "Mohammad Mahdi’s personal website featuring writing, experiences, and web development projects.",
+        "inLanguage": "en",
+        "author": {"@id": "#person"}
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Vazirmatn:wght@400;500;600;700;800&family=Estedad:wght@300;400;500;600;700&family=Dana:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="intro" id="intro" aria-label="MMD intro">
+    <div class="intro-grid"></div>
+    <div class="intro-mark"><span>MMD</span><i>.</i></div>
+    <p>THOUGHTS · CODE · CREATIVITY</p>
+    <div class="intro-line"><span></span></div>
+    <button class="intro-skip" id="skipIntro" type="button" data-i18n="skip">رد کردن</button>
+  </div>
+
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="particles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="MMD home"><span>MMD</span><i>.</i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about" data-i18n="navAbout">درباره من</a>
+      <a href="#writings" data-i18n="navWriting">نوشته‌ها</a>
+      <a href="#portfolio" data-i18n="navPortfolio">نمونه‌کارها</a>
+      <a href="#journey" data-i18n="navJourney">مسیر من</a>
+      <a href="#toolkit" data-i18n="navToolkit">ابزارهای من</a>
+      <a href="#contact" data-i18n="navContact">ارتباط</a>
+    </nav>
+    <div class="header-actions">
+      <a class="language-switch" id="languageSwitch" href="../" lang="fa" hreflang="fa" aria-label="رفتن به نسخه فارسی">FA</a>
+      <button class="theme-switch" id="themeSwitch" type="button" aria-label="Toggle color theme"><span class="theme-icon">☼</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">فضای دیجیتال شخصی من</span><span class="eyebrow-line"></span><small>01 / 05</small></div>
+        <p class="hero-greeting" data-i18n="greeting">سلام، من محمدمهدی‌ام.</p>
+        <h1><span data-i18n="heroLineOne">ایده‌ها را</span><br><span class="gradient-text" data-i18n="heroLineTwo">به تجربه تبدیل می‌کنم.</span></h1>
+        <p class="hero-description" data-i18n="heroDescription">توسعه‌دهنده وب، علاقه‌مند به تکنولوژی و خالق تجربه‌های دیجیتال. اینجا فضایی است برای ایده‌ها، تجربه‌ها و چیزهایی که در مسیر یادگیری کشف می‌کنم.</p>
+        <div class="hero-tags"><span>WEB DEVELOPMENT</span><b>✳</b><span>PERSONAL JOURNEY</span><b>✳</b><span>CREATIVITY</span></div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#writings"><span data-i18n="readWriting">خواندن نوشته‌ها</span><span class="button-arrow">↗</span></a>
+          <a class="button button-quiet" href="#about" data-i18n="moreAbout">بیشتر درباره من</a>
+        </div>
+        <div class="hero-footnote"><span class="scroll-cue"></span><span data-i18n="scrollHint">برای کشف بیشتر اسکرول کن</span></div>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="150">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="visual-cross cross-one">＋</div><div class="visual-cross cross-two">✳</div>
+        <div class="portrait-frame" id="portraitTilt">
+          <div class="portrait-glow"></div>
+          <div class="portrait-placeholder">
+            <img class="portrait-photo" src="../assets/images/mmdprofile.jpg" alt="Portrait of Mohammad Mahdi" fetchpriority="high">
+            <div class="portrait-scan" aria-hidden="true"></div>
+          </div>
+          <div class="frame-corner corner-tl"></div><div class="frame-corner corner-br"></div>
+          <span class="frame-index">MMD / 001</span>
+        </div>
+        <div class="status-card"><span class="status-pulse"></span><div><strong data-i18n="statusTitle">در حال ساختن چیزهای تازه</strong><small>Exploring · Learning · Creating</small></div><span class="status-spark">✳</span></div>
+        <div class="visual-coordinate">51°30'26.4"N<br>00°07'39.0"W</div>
+      </div>
+    </section>
+
+    <section class="intro-strip section-shell reveal">
+      <span class="strip-label">A LITTLE NOTE</span>
+      <p data-i18n="stripText">کنجکاوی، نقطه شروع هر چیزی است که ارزش ساختن دارد.</p>
+      <span class="strip-symbol">↘</span>
+    </section>
+
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading reveal"><div><span class="section-kicker">02 — ABOUT</span><h2 data-i18n="aboutTitle">پشت این <em>صفحه</em> چه کسی است؟</h2></div><p data-i18n="aboutLead">کمی درباره آدمی که پشت کدها، یادداشت‌ها و ایده‌هاست.</p></div>
+      <div class="about-layout">
+        <div class="about-statement about-photo-panel reveal"><img class="about-feature-photo" src="../assets/images/mmdprofile.jpg" alt="محمدمهدی" loading="lazy"></div>
+        <div class="about-copy reveal" data-delay="100"><p data-i18n="aboutP1">من محمدمهدی‌ام؛ به دنیای توسعه وب، تکنولوژی و طراحی تجربه‌های دیجیتال علاقه دارم. از ساختن چیزهای تازه لذت می‌برم و باور دارم هر پروژه فرصتی برای یادگیری عمیق‌تر است.</p><p data-i18n="aboutP2">این وبلاگ دفترچه عمومی مسیر من است؛ جایی برای ثبت آموخته‌ها، تجربه‌های واقعی، ایده‌هایی که ارزش دنبال کردن دارند و چیزهایی که هنوز در حال کشفشان هستم.</p><div class="about-signature">MMD<span>.</span></div></div>
+      </div>
+    </section>
+
+    <section class="content-section writings-section section-shell" id="writings">
+      <div class="section-heading reveal"><div><span class="section-kicker">03 — SELECTED WRITINGS</span><h2 data-i18n="writingTitle">یادداشت‌هایی از <em>مسیر</em></h2></div><p data-i18n="writingLead">فکرها، تجربه‌ها و چیزهایی که دوست دارم با تو به اشتراک بگذارم.</p></div>
+      <div class="filter-row reveal" id="postFilters" role="group" aria-label="Filter articles">
+        <button class="filter-chip active" data-filter="all" data-i18n="filterAll">همه</button>
+        <button class="filter-chip" data-filter="development">Development</button>
+        <button class="filter-chip" data-filter="personal" data-i18n="filterPersonal">مسیر شخصی</button>
+        <button class="filter-chip" data-filter="creativity" data-i18n="filterCreativity">خلاقیت</button>
+      </div>
+      <div class="posts-grid" id="postsGrid">
+        <a class="post-card post-featured reveal" href="articles/first-real-project/" data-post="0" data-category="development">
+          <span class="post-number">01</span><span class="post-art art-code"><span class="art-bracket">{ }</span><span class="art-orbit"></span><small>BUILD / LEARN / REPEAT</small></span>
+          <span class="post-meta"><span>DEVELOPMENT</span><span>5 MIN READ</span></span><strong data-i18n="post1Title">از اولین خط کد تا اولین پروژه واقعی</strong><span class="post-summary" data-i18n="post1Summary">چرا ساختن پروژه‌های کوچک می‌تواند بهترین معلم برنامه‌نویسی باشد؟</span><span class="post-open">↗</span>
+        </a>
+        <a class="post-card reveal" href="articles/learning-is-not-linear/" data-post="1" data-category="personal" data-delay="80">
+          <span class="post-number">02</span><span class="post-art art-notes"><span class="note-lines">— — —<br>— —<br>— — — —</span><span class="note-star">✳</span><small>FIELD NOTES / 002</small></span>
+          <span class="post-meta"><span>PERSONAL</span><span>4 MIN READ</span></span><strong data-i18n="post2Title">یادگیری، یک مسیر خطی نیست</strong><span class="post-summary" data-i18n="post2Summary">درباره روزهایی که پیشرفت دیده نمی‌شود اما اتفاق‌های مهمی در جریان است.</span><span class="post-open">↗</span>
+        </a>
+        <a class="post-card reveal" href="articles/when-an-idea-takes-shape/" data-post="2" data-category="creativity" data-delay="140">
+          <span class="post-number">03</span><span class="post-art art-idea"><span class="idea-orb"></span><span class="idea-type">IDEA<br>→ FORM</span><small>CREATIVE SYSTEMS</small></span>
+          <span class="post-meta"><span>CREATIVITY</span><span>3 MIN READ</span></span><strong data-i18n="post3Title">وقتی یک ایده شکل می‌گیرد</strong><span class="post-summary" data-i18n="post3Summary">چطور مشاهده‌های کوچک می‌توانند شروع یک تجربه دیجیتال تازه باشند.</span><span class="post-open">↗</span>
+        </a>
+      </div>
+      <p class="content-note reveal" data-i18n="demoNote">این نوشته‌ها نمونه اولیه هستند؛ بعداً می‌توانی متن واقعی خودت را جایگزین کنی.</p>
+    </section>
+
+    <section class="content-section portfolio-section section-shell" id="portfolio">
+      <div class="section-heading reveal"><div><span class="section-kicker">04 — SELECTED WORK</span><h2 data-i18n="portfolioTitle">نمونه‌کارهای <em>من</em></h2></div><p data-i18n="portfolioLead">سه قاب برای نمایش پروژه‌ها و تجربه‌هایی که ساخته‌ام.</p></div>
+      <div class="portfolio-grid">
+        <article class="portfolio-card reveal"><div class="portfolio-media"><video class="portfolio-video" controls playsinline preload="metadata" src="../assets/videos/project-01.mp4" aria-label="Project video 1"></video><div class="portfolio-empty"><span class="portfolio-play">▶</span><strong data-i18n="videoPlaceholder">ویدئوی پروژه‌ات را اضافه کن</strong><small>VIDEO SLOT / 01</small></div></div><div class="portfolio-info"><span class="portfolio-index">PROJECT / 01</span><h3 data-i18n="projectOne">پروژه اول</h3></div></article>
+        <article class="portfolio-card reveal" data-delay="80"><div class="portfolio-media"><video class="portfolio-video" controls playsinline preload="metadata" src="../assets/videos/project-02.mp4" aria-label="Project video 2"></video><div class="portfolio-empty"><span class="portfolio-play">▶</span><strong data-i18n="videoPlaceholder">ویدئوی پروژه‌ات را اضافه کن</strong><small>VIDEO SLOT / 02</small></div></div><div class="portfolio-info"><span class="portfolio-index">PROJECT / 02</span><h3 data-i18n="projectTwo">پروژه دوم</h3></div></article>
+        <article class="portfolio-card reveal" data-delay="160"><div class="portfolio-media"><video class="portfolio-video" controls playsinline preload="metadata" src="../assets/videos/project-03.mp4" aria-label="Project video 3"></video><div class="portfolio-empty"><span class="portfolio-play">▶</span><strong data-i18n="videoPlaceholder">ویدئوی پروژه‌ات را اضافه کن</strong><small>VIDEO SLOT / 03</small></div></div><div class="portfolio-info"><span class="portfolio-index">PROJECT / 03</span><h3 data-i18n="projectThree">پروژه سوم</h3></div></article>
+      </div>
+      <p class="content-note reveal" data-i18n="portfolioNote">ویدئوها از پوشه assets/videos بارگذاری می‌شوند؛ فایل‌های پروژه را با نام‌های مشخص‌شده در این پوشه قرار بده.</p>
+    </section>
+
+    <section class="content-section journey-section section-shell" id="journey">
+      <div class="section-heading reveal"><div><span class="section-kicker">04 — THE JOURNEY</span><h2 data-i18n="journeyTitle">مسیر من، <em>قدم به قدم</em></h2></div><p data-i18n="journeyLead">هر نقطه، یک تجربه. هر تجربه، شروع یک مرحله تازه.</p></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><button class="timeline-trigger" aria-expanded="false"><span class="timeline-dot"></span><span class="timeline-date">01 / THE BEGINNING</span><strong data-i18n="time1Title">شروع کنجکاوی</strong><span class="timeline-plus">＋</span></button><div class="timeline-detail"><p data-i18n="time1Text">علاقه به تکنولوژی و کشف اینکه نرم‌افزارها و وب‌سایت‌ها چطور ساخته می‌شوند، جرقه شروع این مسیر بود.</p></div></article>
+        <article class="timeline-item reveal"><button class="timeline-trigger" aria-expanded="false"><span class="timeline-dot"></span><span class="timeline-date">02 / FIRST STEPS</span><strong data-i18n="time2Title">اولین قدم‌های برنامه‌نویسی</strong><span class="timeline-plus">＋</span></button><div class="timeline-detail"><p data-i18n="time2Text">با تمرین، آزمون و خطا و ساخت نمونه‌های کوچک، مفاهیم اولیه برنامه‌نویسی را به تجربه عملی تبدیل کردم.</p></div></article>
+        <article class="timeline-item reveal"><button class="timeline-trigger" aria-expanded="false"><span class="timeline-dot"></span><span class="timeline-date">03 / BUILDING</span><strong data-i18n="time3Title">ساخت پروژه‌های واقعی</strong><span class="timeline-plus">＋</span></button><div class="timeline-detail"><p data-i18n="time3Text">پروژه‌ها کمک کردند با چالش‌های واقعی روبه‌رو شوم، تصمیم‌های فنی بگیرم و از نتیجه کارم یاد بگیرم.</p></div></article>
+        <article class="timeline-item reveal"><button class="timeline-trigger" aria-expanded="false"><span class="timeline-dot"></span><span class="timeline-date">04 / WHAT'S NEXT</span><strong data-i18n="time4Title">ادامه مسیر؛ همیشه در حال ساختن</strong><span class="timeline-plus">＋</span></button><div class="timeline-detail"><p data-i18n="time4Text">این مسیر تمام نشده است. هدف بعدی، عمیق‌تر شدن در توسعه وب، تجربه کاربری و ساخت محصولاتی بهتر است.</p></div></article>
+      </div>
+      <p class="content-note reveal" data-i18n="timelineNote">رویدادها فعلاً ساختار نمونه‌اند و می‌توانیم بعداً تاریخ‌ها و دستاوردهای دقیق را وارد کنیم.</p>
+    </section>
+
+    <section class="content-section toolkit-section section-shell" id="toolkit">
+      <div class="section-heading reveal"><div><span class="section-kicker">05 — MY TOOLKIT</span><h2 data-i18n="toolkitTitle">چیزهایی که با آن‌ها <em>می‌سازم</em></h2></div><p data-i18n="toolkitLead">ابزارها و مهارت‌هایی که در مسیر یادگیری و ساخت پروژه‌ها همراه من هستند.</p></div>
+      <div class="toolkit-grid">
+        <div class="toolkit-card reveal"><span class="toolkit-icon">Py</span><div><strong>Python</strong><small data-i18n="skillLearning">در حال یادگیری و استفاده</small></div><span class="toolkit-index">01</span></div>
+        <div class="toolkit-card reveal" data-delay="50"><span class="toolkit-icon">HT</span><div><strong>HTML & CSS</strong><small data-i18n="skillWeb">ساختار و ظاهر وب</small></div><span class="toolkit-index">02</span></div>
+        <div class="toolkit-card reveal" data-delay="100"><span class="toolkit-icon">JS</span><div><strong>JavaScript</strong><small data-i18n="skillInteractive">تعامل در وب</small></div><span class="toolkit-index">03</span></div>
+        <div class="toolkit-card reveal" data-delay="150"><span class="toolkit-icon">GH</span><div><strong>Git & GitHub</strong><small data-i18n="skillVersion">مدیریت نسخه و پروژه</small></div><span class="toolkit-index">04</span></div>
+        <div class="toolkit-card reveal" data-delay="200"><span class="toolkit-icon">UI</span><div><strong>UI / UX</strong><small data-i18n="skillDesign">طراحی تجربه دیجیتال</small></div><span class="toolkit-index">05</span></div>
+        <div class="toolkit-card toolkit-note reveal" data-delay="250"><span class="toolkit-spark">✳</span><strong data-i18n="toolkitNote">جعبه ابزار همیشه در حال رشد است.</strong><small>ALWAYS EXPLORING SOMETHING NEW</small></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-panel reveal">
+        <span class="section-kicker">06 — CONTACT</span><h2 data-i18n="contactTitle">ایده‌ای در ذهنته؟<br><em>با هم شروعش کنیم.</em></h2>
+        <p data-i18n="contactLead">برای گفت‌وگو، همکاری یا فقط گفتن یک سلام، پیام تو خوشحال‌کننده است.</p>
+        <form class="contact-form" id="contactForm">
+          <label><span data-i18n="nameLabel">نام</span><input name="name" required autocomplete="name" placeholder="..." data-placeholder-fa="نامت را بنویس" data-placeholder-en="Your name"></label>
+          <label><span data-i18n="emailLabel">ایمیل</span><input name="email" type="email" required autocomplete="email" placeholder="name@example.com"></label>
+          <label class="message-label"><span data-i18n="messageLabel">پیام</span><textarea name="message" rows="4" required placeholder="..." data-placeholder-fa="پیامت را اینجا بنویس..." data-placeholder-en="Write your message..."></textarea></label>
+          <button class="button button-primary send-button" type="submit"><span data-i18n="sendMessage">ارسال پیام</span><span class="button-arrow">↗</span></button>
+          <p class="form-hint" data-i18n="formHint">پس از ثبت پیام، نتیجه از طریق ایمیل اطلاع‌رسانی می‌شود.</p><p class="contact-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact-links"><a href="mailto:mohammadmahdimazaher65@gmail.com"><span class="link-icon">✉</span><span>EMAIL</span><span>↗</span></a><a href="https://github.com/mohammadmahdimazaher" target="_blank" rel="noreferrer"><span class="link-icon">⌘</span><span>GITHUB</span><span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell"><a class="brand footer-brand" href="#home"><span>MMD</span><i>.</i></a><p data-i18n="footerLine">با کنجکاوی ساخته شده؛ با یادگیری ادامه دارد.</p><span>© <span id="year"></span> MMD. — PERSONAL DIGITAL SPACE</span></footer>
+
+  <div class="article-overlay" id="articleOverlay" aria-hidden="true">
+    <button class="article-close" id="articleClose" aria-label="Close article">×</button>
+    <article class="article-sheet" id="articleSheet"><div class="article-topline"><span id="articleCategory">DEVELOPMENT</span><span id="articleReadTime">5 MIN READ</span></div><h2 id="articleTitle"></h2><p class="article-intro" id="articleIntro"></p><div class="article-body" id="articleBody"></div><button class="article-back" id="articleBack" type="button"><span>←</span><span data-i18n="backToWriting">بازگشت به نوشته‌ها</span></button></article>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+</body>
+</html>
