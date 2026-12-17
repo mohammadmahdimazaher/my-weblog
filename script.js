@@ -90,8 +90,15 @@ $("#contactForm").addEventListener("submit",async e=>{
  const setFeedback=(msg,error=false)=>{feedback.textContent=msg;feedback.dataset.state=error?"error":"success"};
  button.disabled=true;button.dataset.originalText=button.textContent;button.textContent=language==="fa"?"در حال ارسال...":"Sending...";
  try{
-  const response=await fetch("http://127.0.0.1:8000/api/messages/",{
-   method:"POST",headers:{"Content-Type":"application/json"},
+  const apiBase=document.documentElement.dataset.apiBase||"http://127.0.0.1:8000";
+  const csrfResponse=await fetch(apiBase+"/api/csrf/",{credentials:"include"});
+  if(!csrfResponse.ok)throw new Error("Could not initialize secure contact session");
+  const csrfToken=document.cookie.split("; ").find(row=>row.startsWith("csrftoken="))?.split("=")[1];
+  if(!csrfToken)throw new Error("Security token is unavailable");
+  const response=await fetch(apiBase+"/api/messages/",{
+   method:"POST",
+   credentials:"include",
+   headers:{"Content-Type":"application/json","X-CSRFToken":decodeURIComponent(csrfToken)},
    body:JSON.stringify({name,email,message,language})
   });
   const result=await response.json();
